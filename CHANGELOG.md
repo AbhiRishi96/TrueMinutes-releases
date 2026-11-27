@@ -2,6 +2,18 @@
 
 All notable changes to TrueMinutes releases.
 
+## [0.9.06] — 2026-11-27
+
+### Fixed
+- Follow the microphone state shown in Google Meet picture-in-picture.
+- Recover browser audio capture after stream interruptions and cancel stale restart attempts when capture stops.
+
+### Added
+- An optional project workspace groups meeting evidence and linked tasks.
+
+### Changed
+- Updated the meeting library, Ask message formatting, calendar, and settings layouts.
+
 ## [0.9.05] — 2026-11-17
 
 ### Added

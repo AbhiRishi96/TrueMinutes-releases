@@ -6,36 +6,32 @@
     <description>TrueMinutes update feed</description>
     <language>en</language>
     <item>
-      <title>TrueMinutes 0.9.05</title>
-      <pubDate>Tue, 17 Nov 2026 09:10:19 +0000</pubDate>
-      <sparkle:version>202611170983</sparkle:version>
-      <sparkle:shortVersionString>0.9.05</sparkle:shortVersionString>
+      <title>TrueMinutes 0.9.06</title>
+      <pubDate>Fri, 27 Nov 2026 09:27:27 +0000</pubDate>
+      <sparkle:version>202611270984</sparkle:version>
+      <sparkle:shortVersionString>0.9.06</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<p>TrueMinutes 0.9.05 (build 202611170983)</p>
-<h3>Added</h3>
-<ul>
-<li><strong>External transcripts</strong> can be imported from TXT, Markdown, SRT, VTT, DOCX, selectable-text PDF, or pasted text. Review a preview and parser warnings before importing.</li>
-<li><strong>Meeting mapping</strong> adds an imported transcript to an existing meeting or creates a library meeting with your chosen title and date. Multiple sources retain their speaker labels and cue/page/paragraph locations.</li>
-<li><strong>Source management</strong> opens retained original files and removes individual imports while preserving recorded transcripts. Ask source links reveal the relevant transcript row.</li>
-</ul>
+<p>TrueMinutes 0.9.06 (build 202611270984)</p>
 <h3>Fixed</h3>
 <ul>
-<li><strong>Evidence safety</strong> keeps imported subtitle times separate from recorded audio, preserves imports during audio recovery, and prevents imported corrections from being attached to unrelated audio.</li>
-<li><strong>Summary review</strong> preserves edited summaries and offers a separate generated draft; outdated drafts cannot replace notes after transcript changes.</li>
-<li><strong>Cloud sync</strong> includes imported text and provenance without uploading local source paths or original document files. Immediate import/removal changes receive distinct revisions.</li>
+<li>Follow the microphone state shown in Google Meet picture-in-picture.</li>
+<li>Recover browser audio capture after stream interruptions and cancel stale restart attempts when capture stops.</li>
 </ul>
-<h3>Notes</h3>
+<h3>Added</h3>
 <ul>
-<li>Scanned PDFs need selectable text; OCR is not included. Imports are limited to 20 MiB per file.</li>
-<li>This update retains the existing internal signing channel and is not Apple notarized.</li>
+<li>An optional project workspace groups meeting evidence and linked tasks.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Updated the meeting library, Ask message formatting, calendar, and settings layouts.</li>
 </ul>
 ]]></description>
       <enclosure
-        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.05/TrueMinutes-0.9.05.dmg"
-        length="67170757"
+        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.06/TrueMinutes-0.9.06.dmg"
+        length="68172800"
         type="application/octet-stream"
-        sparkle:edSignature="/bLHILaExzi2J3lFFHoBwSitqGxcVeGBeeERX1mf927hXbzr1rBxTKqFTrmaZyvBnYKILMx1lDLfmDDbF38eCQ==" />
+        sparkle:edSignature="wXyhqJsKk3LdW+YVO+wtFt3rVsZjMxj99HxclQJwIwKY4eDSSh9LcjVzFZ97+WND4+mki/M3IlM8hQne39WnAw==" />
     </item>
   </channel>
 </rss>
