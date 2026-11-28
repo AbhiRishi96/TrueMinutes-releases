@@ -6,28 +6,23 @@
     <description>TrueMinutes update feed</description>
     <language>en</language>
     <item>
-      <title>TrueMinutes 0.9.07</title>
-      <pubDate>Sat, 28 Nov 2026 10:22:58 +0000</pubDate>
-      <sparkle:version>202611281085</sparkle:version>
-      <sparkle:shortVersionString>0.9.07</sparkle:shortVersionString>
+      <title>TrueMinutes 0.9.08</title>
+      <pubDate>Sat, 28 Nov 2026 17:48:12 +0000</pubDate>
+      <sparkle:version>202611281786</sparkle:version>
+      <sparkle:shortVersionString>0.9.08</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<p>TrueMinutes 0.9.07 (build 202611281085)</p>
-<h3>Added</h3>
+<p>TrueMinutes 0.9.08 (build 202611281786)</p>
+<h3>Fixed</h3>
 <ul>
-<li>First-time setup offers Parakeet v3 on Apple Silicon. It improves English transcripts after recording and uses your vocabulary to help recognize names.</li>
-<li>Track the model download from setup or Settings. If you quit during download, TrueMinutes checks and reuses completed files when you reopen it.</li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li>Removed unused interface and audio-storage code.</li>
+<li>Reopens meeting libraries created by earlier development builds. The update recognizes their existing database migrations and preserves saved meetings, transcripts, folders, and Ask conversations.</li>
 </ul>
 ]]></description>
       <enclosure
-        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.07/TrueMinutes-0.9.07.dmg"
-        length="67648501"
+        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.08/TrueMinutes-0.9.08.dmg"
+        length="67654907"
         type="application/octet-stream"
-        sparkle:edSignature="sksEJ9PTwvrtuXD+hdSUZrvJhEsfQ2NxNP3GXzrWE4Tsuw+vnUFOQADJRa367R5jHwGRy09x6YdKJd1NelGJCw==" />
+        sparkle:edSignature="arGONKM96zLRNp3iqB3vhWw5tMm90QXMqIWHGxhmm+xMcSrLa9HJjX90otBL6sGpzeSD6oAZpG+RQXBQTaIeDw==" />
     </item>
   </channel>
 </rss>

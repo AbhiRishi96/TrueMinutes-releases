@@ -2,6 +2,11 @@
 
 All notable changes to TrueMinutes releases.
 
+## [0.9.08] — 2026-11-28
+
+### Fixed
+- Reopens meeting libraries created by earlier development builds. The update recognizes their existing database migrations and preserves saved meetings, transcripts, folders, and Ask conversations.
+
 ## [0.9.07] — 2026-11-28
 
 ### Added
