@@ -2,6 +2,15 @@
 
 All notable changes to TrueMinutes releases.
 
+## [0.9.07] — 2026-11-28
+
+### Added
+- First-time setup offers Parakeet v3 on Apple Silicon. It improves English transcripts after recording and uses your vocabulary to help recognize names.
+- Track the model download from setup or Settings. If you quit during download, TrueMinutes checks and reuses completed files when you reopen it.
+
+### Changed
+- Removed unused interface and audio-storage code.
+
 ## [0.9.06] — 2026-11-27
 
 ### Fixed
