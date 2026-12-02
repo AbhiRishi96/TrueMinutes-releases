@@ -6,23 +6,33 @@
     <description>TrueMinutes update feed</description>
     <language>en</language>
     <item>
-      <title>TrueMinutes 0.9.08</title>
-      <pubDate>Sat, 28 Nov 2026 17:48:12 +0000</pubDate>
-      <sparkle:version>202611281786</sparkle:version>
-      <sparkle:shortVersionString>0.9.08</sparkle:shortVersionString>
+      <title>TrueMinutes 0.9.09</title>
+      <pubDate>Wed, 02 Dec 2026 14:01:06 +0000</pubDate>
+      <sparkle:version>202612021387</sparkle:version>
+      <sparkle:shortVersionString>0.9.09</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<p>TrueMinutes 0.9.08 (build 202611281786)</p>
-<h3>Fixed</h3>
+<p>TrueMinutes 0.9.09 (build 202612021387)</p>
+<h3>Recording and transcription</h3>
 <ul>
-<li>Reopens meeting libraries created by earlier development builds. The update recognizes their existing database migrations and preserves saved meetings, transcripts, folders, and Ask conversations.</li>
+<li><strong>Simpler transcription settings.</strong> Choose how you want TrueMinutes to transcribe, then open advanced settings for model and engine controls.</li>
+<li><strong>Menu bar recording.</strong> Start an in-person recording directly from the menu bar. An upcoming calendar meeting appears up to 15 minutes before it starts. Choose <strong>Record</strong> to prepare to capture when you join, or <strong>Skip</strong> to dismiss that meeting.</li>
+<li><strong>Multi-display recording status.</strong> Drag the floating recording pill to another display while recording.</li>
+<li><strong>Clearer speaker turns.</strong> For new recordings with timed post-meeting transcription, TrueMinutes can split text as speakers change and flag overlapping speech. Voices mixed into the same track during overlap can still be difficult to attribute.</li>
+<li><strong>Speaker echo preview.</strong> An optional setting under <strong>Transcription → Advanced settings</strong> reduces detected speaker playback in live mic transcription while preserving the original audio. It’s off by default.</li>
+<li><strong>Subtitle comparison.</strong> When you import an SRT or VTT into a newly recorded meeting, the preview can show likely matches alongside the recorded text. Both sources keep their original timestamps and text.</li>
+</ul>
+<h3>Ask and meeting library</h3>
+<ul>
+<li><strong>Better cross-meeting answers.</strong> Ask searches across more relevant meetings and transcript passages for topics discussed over time, with links back to the source.</li>
+<li><strong>Correct meeting status.</strong> Meetings now move out of the processing state when their summaries are ready. Older meetings stuck in that state can recover when their saved transcript and summary are already complete.</li>
 </ul>
 ]]></description>
       <enclosure
-        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.08/TrueMinutes-0.9.08.dmg"
-        length="67654907"
+        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.09/TrueMinutes-0.9.09.dmg"
+        length="67905836"
         type="application/octet-stream"
-        sparkle:edSignature="arGONKM96zLRNp3iqB3vhWw5tMm90QXMqIWHGxhmm+xMcSrLa9HJjX90otBL6sGpzeSD6oAZpG+RQXBQTaIeDw==" />
+        sparkle:edSignature="qWwb5VHsG6mWS5qbvn+yF3NKpAibekd4BKTXKykUqUmgoqm/FePNdeZl807/ej/46wuzbw/b4raoquZp6geZCA==" />
     </item>
   </channel>
 </rss>

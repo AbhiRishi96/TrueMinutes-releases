@@ -2,6 +2,22 @@
 
 All notable changes to TrueMinutes releases.
 
+## [0.9.09] — 2026-12-02
+
+### Recording and transcription
+
+- **Simpler transcription settings.** Choose how you want TrueMinutes to transcribe, then open advanced settings for model and engine controls.
+- **Menu bar recording.** Start an in-person recording directly from the menu bar. An upcoming calendar meeting appears up to 15 minutes before it starts. Choose **Record** to prepare to capture when you join, or **Skip** to dismiss that meeting.
+- **Multi-display recording status.** Drag the floating recording pill to another display while recording.
+- **Clearer speaker turns.** For new recordings with timed post-meeting transcription, TrueMinutes can split text as speakers change and flag overlapping speech. Voices mixed into the same track during overlap can still be difficult to attribute.
+- **Speaker echo preview.** An optional setting under **Transcription → Advanced settings** reduces detected speaker playback in live mic transcription while preserving the original audio. It’s off by default.
+- **Subtitle comparison.** When you import an SRT or VTT into a newly recorded meeting, the preview can show likely matches alongside the recorded text. Both sources keep their original timestamps and text.
+
+### Ask and meeting library
+
+- **Better cross-meeting answers.** Ask searches across more relevant meetings and transcript passages for topics discussed over time, with links back to the source.
+- **Correct meeting status.** Meetings now move out of the processing state when their summaries are ready. Older meetings stuck in that state can recover when their saved transcript and summary are already complete.
+
 ## [0.9.08] — 2026-11-28
 
 ### Fixed
