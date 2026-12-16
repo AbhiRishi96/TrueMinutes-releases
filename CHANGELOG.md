@@ -2,6 +2,24 @@
 
 All notable changes to TrueMinutes releases.
 
+## [0.9.10] — 2026-12-16
+
+### Transcripts and speakers
+
+- Save a corrected spelling to your Personal Dictionary and reuse it in future transcripts. Review, disable or remove saved spellings in Settings.
+- Edit a speaker for one line or a whole group, and review the affected lines before merging. Experimental local voice profiles can suggest names when enabled. Save a profile only with permission.
+- Protect transcript edits when background processing finishes.
+
+### Home and Ask
+
+- Expand Home lists to see more work. Open a suggested question as an editable draft scoped to the meeting.
+- Read conversation history, meeting titles and timestamps more easily in light mode. Recording and transcription indicators stay visible as they animate.
+- Start locally without an account and set up sync later.
+
+### Installation
+
+- This build uses the TrueMinutes Internal signing identity and is not Apple-notarized. macOS may show a Gatekeeper warning or request Keychain authorization.
+
 ## [0.9.09] — 2026-12-02
 
 ### Recording and transcription
