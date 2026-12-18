@@ -2,6 +2,13 @@
 
 All notable changes to TrueMinutes releases.
 
+## [0.9.11] — 2026-12-16
+
+### Lower CPU usage
+
+- Fixed a loop that could cause TrueMinutes and the macOS authentication service (coreauthd) to use excessive CPU while checking saved credentials.
+- TrueMinutes now waits five seconds before retrying a missing or unavailable credential during routine settings checks. Saving a credential or granting access refreshes the result immediately.
+
 ## [0.9.10] — 2026-12-16
 
 ### Transcripts and speakers

@@ -6,35 +6,24 @@
     <description>TrueMinutes update feed</description>
     <language>en</language>
     <item>
-      <title>TrueMinutes 0.9.10</title>
-      <pubDate>Wed, 16 Dec 2026 07:05:25 +0000</pubDate>
-      <sparkle:version>202612160001</sparkle:version>
-      <sparkle:shortVersionString>0.9.10</sparkle:shortVersionString>
+      <title>TrueMinutes 0.9.11</title>
+      <pubDate>Fri, 18 Dec 2026 06:26:17 +0000</pubDate>
+      <sparkle:version>202612160002</sparkle:version>
+      <sparkle:shortVersionString>0.9.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>[0.9.10] — 2026-12-16</h2>
-<h3>Transcripts and speakers</h3>
+<h2>[0.9.11] — 2026-12-16</h2>
+<h3>Lower CPU usage</h3>
 <ul>
-<li>Save a corrected spelling to your Personal Dictionary and reuse it in future transcripts. Review, disable or remove saved spellings in Settings.</li>
-<li>Edit a speaker for one line or a whole group, and review the affected lines before merging. Experimental local voice profiles can suggest names when enabled. Save a profile only with permission.</li>
-<li>Protect transcript edits when background processing finishes.</li>
-</ul>
-<h3>Home and Ask</h3>
-<ul>
-<li>Expand Home lists to see more work. Open a suggested question as an editable draft scoped to the meeting.</li>
-<li>Read conversation history, meeting titles and timestamps more easily in light mode. Recording and transcription indicators stay visible as they animate.</li>
-<li>Start locally without an account and set up sync later.</li>
-</ul>
-<h3>Installation</h3>
-<ul>
-<li>This build uses the TrueMinutes Internal signing identity and is not Apple-notarized. macOS may show a Gatekeeper warning or request Keychain authorization.</li>
+<li>Fixed a loop that could cause TrueMinutes and the macOS authentication service (coreauthd) to use excessive CPU while checking saved credentials.</li>
+<li>TrueMinutes now waits five seconds before retrying a missing or unavailable credential during routine settings checks. Saving a credential or granting access refreshes the result immediately.</li>
 </ul>
 ]]></description>
       <enclosure
-        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.10/TrueMinutes-0.9.10.dmg"
-        length="68314666"
+        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.11/TrueMinutes-0.9.11.dmg"
+        length="68324869"
         type="application/octet-stream"
-        sparkle:edSignature="vLwpszY1BmhGZ9jWKoyjASTEtvUBsVb8JBUtAYS8qR9Lfs1XEwY9xii97aXJpbK1sJNwO3iPeiML2PS+xEMcDA==" />
+        sparkle:edSignature="7H5myxg7q3RGydBiq2zrKdk00jAtmSTfFG12sksKg4ccNfLD2963Sd2TLXEN1sdCO/G08cn0ZXMPf1TKZ1hPBw==" />
     </item>
   </channel>
 </rss>
