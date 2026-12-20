@@ -6,24 +6,36 @@
     <description>TrueMinutes update feed</description>
     <language>en</language>
     <item>
-      <title>TrueMinutes 0.9.11</title>
-      <pubDate>Fri, 18 Dec 2026 06:26:17 +0000</pubDate>
-      <sparkle:version>202612160002</sparkle:version>
-      <sparkle:shortVersionString>0.9.11</sparkle:shortVersionString>
+      <title>TrueMinutes 0.9.12</title>
+      <pubDate>Sun, 20 Dec 2026 15:03:10 +0000</pubDate>
+      <sparkle:version>202612200001</sparkle:version>
+      <sparkle:shortVersionString>0.9.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>[0.9.11] — 2026-12-16</h2>
-<h3>Lower CPU usage</h3>
+<h2>[0.9.12] — 2026-12-20</h2>
+<h3>TrueMinutes Memory</h3>
 <ul>
-<li>Fixed a loop that could cause TrueMinutes and the macOS authentication service (coreauthd) to use excessive CPU while checking saved credentials.</li>
-<li>TrueMinutes now waits five seconds before retrying a missing or unavailable credential during routine settings checks. Saving a credential or granting access refreshes the result immediately.</li>
+<li>Turn on <strong>TrueMinutes Memory (Context Graph)</strong> in Settings → Integrations. Choose existing and future meetings or start with future meetings only. You can include recordings, imported transcripts and personal notes separately.</li>
+<li>Open <strong>Trace History</strong> from a decision, action item, question or note. Follow the discussion across meetings and jump to the original transcript, import or personal note.</li>
+<li>Ask what changed, why a decision was made or which commitments are still open. Choose a project or meetings to narrow the answers. Check the linked sources when a result matters.</li>
+<li>Review possible reversals, dependencies and completions before they change the history. Your reviews survive a rebuild.</li>
+<li>Open a briefing from the calendar before a meeting. Home shows follow-ups and connections that need review.</li>
+</ul>
+<h3>Processing and sync</h3>
+<ul>
+<li>Memory is off by default. It processes saved transcripts on this Mac and yields to recording, transcription and Ask. It uses lightweight extraction when no compact model is available. You can pause, resume, rebuild or delete the graph in Settings.</li>
+<li>If encrypted sync is enabled, events, supporting quotes, connections and reviews sync across devices. Deleting graph data also syncs those deletions. Large deletions can pause sync for review. Your meetings and transcripts are preserved.</li>
+</ul>
+<h3>Installation</h3>
+<ul>
+<li>This build uses the TrueMinutes Internal signing identity and has no Apple notarization. macOS may show a Gatekeeper warning or ask for Keychain access after updating.</li>
 </ul>
 ]]></description>
       <enclosure
-        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.11/TrueMinutes-0.9.11.dmg"
-        length="68324869"
+        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.12/TrueMinutes-0.9.12.dmg"
+        length="69929487"
         type="application/octet-stream"
-        sparkle:edSignature="7H5myxg7q3RGydBiq2zrKdk00jAtmSTfFG12sksKg4ccNfLD2963Sd2TLXEN1sdCO/G08cn0ZXMPf1TKZ1hPBw==" />
+        sparkle:edSignature="sNVicYwFzzdp6ERRP6uD92Tjsw6d2kkwUSdga4i4knKuZC4EG29hVvQWUrIktpUrRjBjm7l08tBgFgIwjhK6BA==" />
     </item>
   </channel>
 </rss>

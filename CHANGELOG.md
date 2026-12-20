@@ -2,6 +2,27 @@
 
 All notable changes to TrueMinutes releases.
 
+## [Unreleased]
+
+## [0.9.12] — 2026-12-20
+
+### TrueMinutes Memory
+
+- Turn on **TrueMinutes Memory (Context Graph)** in Settings → Integrations. Choose existing and future meetings or start with future meetings only. You can include recordings, imported transcripts and personal notes separately.
+- Open **Trace History** from a decision, action item, question or note. Follow the discussion across meetings and jump to the original transcript, import or personal note.
+- Ask what changed, why a decision was made or which commitments are still open. Choose a project or meetings to narrow the answers. Check the linked sources when a result matters.
+- Review possible reversals, dependencies and completions before they change the history. Your reviews survive a rebuild.
+- Open a briefing from the calendar before a meeting. Home shows follow-ups and connections that need review.
+
+### Processing and sync
+
+- Memory is off by default. It processes saved transcripts on this Mac and yields to recording, transcription and Ask. It uses lightweight extraction when no compact model is available. You can pause, resume, rebuild or delete the graph in Settings.
+- If encrypted sync is enabled, events, supporting quotes, connections and reviews sync across devices. Deleting graph data also syncs those deletions. Large deletions can pause sync for review. Your meetings and transcripts are preserved.
+
+### Installation
+
+- This build uses the TrueMinutes Internal signing identity and has no Apple notarization. macOS may show a Gatekeeper warning or ask for Keychain access after updating.
+
 ## [0.9.11] — 2026-12-16
 
 ### Lower CPU usage
