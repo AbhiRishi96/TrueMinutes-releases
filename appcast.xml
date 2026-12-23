@@ -6,36 +6,49 @@
     <description>TrueMinutes update feed</description>
     <language>en</language>
     <item>
-      <title>TrueMinutes 0.9.12</title>
-      <pubDate>Sun, 20 Dec 2026 15:03:10 +0000</pubDate>
-      <sparkle:version>202612200001</sparkle:version>
-      <sparkle:shortVersionString>0.9.12</sparkle:shortVersionString>
+      <title>TrueMinutes 0.9.14</title>
+      <pubDate>Wed, 23 Dec 2026 12:21:57 +0000</pubDate>
+      <sparkle:version>202612230001</sparkle:version>
+      <sparkle:shortVersionString>0.9.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>[0.9.12] — 2026-12-20</h2>
-<h3>TrueMinutes Memory</h3>
+<h2>[0.9.14] — 2026-12-23</h2>
+<h3>Find the right recording</h3>
 <ul>
-<li>Turn on <strong>TrueMinutes Memory (Context Graph)</strong> in Settings → Integrations. Choose existing and future meetings or start with future meetings only. You can include recordings, imported transcripts and personal notes separately.</li>
-<li>Open <strong>Trace History</strong> from a decision, action item, question or note. Follow the discussion across meetings and jump to the original transcript, import or personal note.</li>
-<li>Ask what changed, why a decision was made or which commitments are still open. Choose a project or meetings to narrow the answers. Check the linked sources when a result matters.</li>
-<li>Review possible reversals, dependencies and completions before they change the history. Your reviews survive a rebuild.</li>
-<li>Open a briefing from the calendar before a meeting. Home shows follow-ups and connections that need review.</li>
+<li>Group meetings by date, project or series. Collapse a group to focus on the next one, or click a project name to open it.</li>
+<li>Use <strong>With transcript</strong> to find recordings you can read. <strong>Needs attention</strong> shows recording, transcription and summary errors.</li>
+<li>A matching calendar event or meeting room can supply the saved transcript name. Recurring meetings show the date and time separately in the library. Reconnecting a calendar also checks older recordings.</li>
+<li>For unnamed calls, review a suggested title from the calendar or transcript and choose <strong>Use as title</strong>. Your edits take priority.</li>
+<li>Google Meet, Microsoft Teams, Zoom, Slack, Webex and Discord now have built-in logos. Renaming a meeting keeps its logo. Click the icon in the transcript header to correct it on this Mac. Choose <strong>Automatic</strong> to undo the correction.</li>
 </ul>
-<h3>Processing and sync</h3>
+<h3>Organize a series once</h3>
 <ul>
-<li>Memory is off by default. It processes saved transcripts on this Mac and yields to recording, transcription and Ask. It uses lightweight extraction when no compact model is available. You can pause, resume, rebuild or delete the graph in Settings.</li>
-<li>If encrypted sync is enabled, events, supporting quotes, connections and reviews sync across devices. Deleting graph data also syncs those deletions. Large deletions can pause sync for review. Your meetings and transcripts are preserved.</li>
+<li>Browse <strong>Projects</strong> to find related series and one-off discussions. The sidebar groups matching project names across calendar accounts and nests subprojects. <strong>Other meetings</strong> shows calls outside a series.</li>
+<li>Assign or drag a recurring meeting to a project or series to include past and future calls. Turn off <strong>Apply to the whole series</strong> in <strong>Organize meeting</strong> to move just one recording.</li>
+<li>Find ungrouped recordings in <strong>Unassigned</strong>. If a recurring invite is missing, open <strong>Organize meeting → Series</strong> on an unnamed call to review similar times. Rejoining one invitation no longer creates a recurring series by itself.</li>
 </ul>
-<h3>Installation</h3>
+<h3>Ask and Memory</h3>
 <ul>
-<li>This build uses the TrueMinutes Internal signing identity and has no Apple notarization. macOS may show a Gatekeeper warning or ask for Keychain access after updating.</li>
+<li>With Memory enabled, Trace History checks the same series first and then the same project. Meetings assigned to different projects stay separate even when they share a recurring invite.</li>
+<li>See matching transcript excerpts while Ask prepares an answer. Open a source to check a quote, search for an exact phrase in quotation marks or ask what changed since an earlier discussion.</li>
+<li><strong>Future meetings only</strong> excludes existing sources. Resuming with that setting keeps previously processed sources and skips material added while Memory was off.</li>
+</ul>
+<h3>Recording and performance</h3>
+<ul>
+<li>Switching browser tabs during a call no longer ends the recording or prompts you to record it again. The live transcript shows a single notice when another tab is playing audio.</li>
+<li>The local inference helper can go idle after it finishes work.</li>
+</ul>
+<h3>Before updating</h3>
+<ul>
+<li>This update upgrades the local meeting library. Back up your library before updating if you may need to return to an older version.</li>
+<li>Signed with TrueMinutes Internal and distributed without Apple notarization. macOS may show a Gatekeeper warning or ask for Keychain access after the update.</li>
 </ul>
 ]]></description>
       <enclosure
-        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.12/TrueMinutes-0.9.12.dmg"
-        length="69929487"
+        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.14/TrueMinutes-0.9.14.dmg"
+        length="71755739"
         type="application/octet-stream"
-        sparkle:edSignature="sNVicYwFzzdp6ERRP6uD92Tjsw6d2kkwUSdga4i4knKuZC4EG29hVvQWUrIktpUrRjBjm7l08tBgFgIwjhK6BA==" />
+        sparkle:edSignature="xToNqtV9ASes0gT9mjbw77c/YSaqTD1vXFGXUAo6EuR6k/WCvotcnbeeSR9HHbp4ICjpb+z+CjskVr4iBpsKCA==" />
     </item>
   </channel>
 </rss>

@@ -4,6 +4,61 @@ All notable changes to TrueMinutes releases.
 
 ## [Unreleased]
 
+## [0.9.14] — 2026-12-23
+
+### Find the right recording
+
+- Group meetings by date, project or series. Collapse a group to focus on the next one, or click a project name to open it.
+- Use **With transcript** to find recordings you can read. **Needs attention** shows recording, transcription and summary errors.
+- A matching calendar event or meeting room can supply the saved transcript name. Recurring meetings show the date and time separately in the library. Reconnecting a calendar also checks older recordings.
+- For unnamed calls, review a suggested title from the calendar or transcript and choose **Use as title**. Your edits take priority.
+- Google Meet, Microsoft Teams, Zoom, Slack, Webex and Discord now have built-in logos. Renaming a meeting keeps its logo. Click the icon in the transcript header to correct it on this Mac. Choose **Automatic** to undo the correction.
+
+### Organize a series once
+
+- Browse **Projects** to find related series and one-off discussions. The sidebar groups matching project names across calendar accounts and nests subprojects. **Other meetings** shows calls outside a series.
+- Assign or drag a recurring meeting to a project or series to include past and future calls. Turn off **Apply to the whole series** in **Organize meeting** to move just one recording.
+- Find ungrouped recordings in **Unassigned**. If a recurring invite is missing, open **Organize meeting → Series** on an unnamed call to review similar times. Rejoining one invitation no longer creates a recurring series by itself.
+
+### Ask and Memory
+
+- With Memory enabled, Trace History checks the same series first and then the same project. Meetings assigned to different projects stay separate even when they share a recurring invite.
+- See matching transcript excerpts while Ask prepares an answer. Open a source to check a quote, search for an exact phrase in quotation marks or ask what changed since an earlier discussion.
+- **Future meetings only** excludes existing sources. Resuming with that setting keeps previously processed sources and skips material added while Memory was off.
+
+### Recording and performance
+
+- Switching browser tabs during a call no longer ends the recording or prompts you to record it again. The live transcript shows a single notice when another tab is playing audio.
+- The local inference helper can go idle after it finishes work.
+
+### Before updating
+
+- This update upgrades the local meeting library. Back up your library before updating if you may need to return to an older version.
+- Signed with TrueMinutes Internal and distributed without Apple notarization. macOS may show a Gatekeeper warning or ask for Keychain access after the update.
+
+## [0.9.13] — 2026-12-21
+
+### Find recurring meetings
+
+- Open **Series** in the sidebar to see recurring discussions together. Use **Projects** to find related series and one-off meetings.
+- Check **Needs review** when TrueMinutes can’t place a meeting confidently. You can assign a series or project, exclude a suggestion or reset those choices. Your manual folders stay in place.
+- With Memory enabled, Trace History looks for related events in the same series first, then in a shared project. A common topic or speaker alone no longer connects separate meetings.
+
+### Ask TrueMinutes
+
+- See matching transcript excerpts while Ask prepares an answer. Open a source to jump to the original passage. These previews stay out of saved chat history.
+- Ask what changed since an earlier discussion. Ask checks the linked sources against your selected meetings and flags conflicting accounts for review.
+- Ask about a clear owner, deadline or decision in one selected meeting to get a direct quote when the transcript supports a single answer. Ask checks for later corrections before saving it.
+- Search for spoken phrases in quotation marks without turning words inside them into date filters or requests for a different answer format.
+
+### Memory settings
+
+- Selecting **Future meetings only** excludes existing sources from Memory. Turning Memory back on with the same setting keeps previously processed sources and skips material added while it was off.
+
+### Installation
+
+- This build uses the TrueMinutes Internal signing identity and has no Apple notarization. macOS may show a Gatekeeper warning or ask for Keychain access after updating.
+
 ## [0.9.12] — 2026-12-20
 
 ### TrueMinutes Memory
