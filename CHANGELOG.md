@@ -4,6 +4,42 @@ All notable changes to TrueMinutes releases.
 
 ## [Unreleased]
 
+## [0.9.15] — 2026-12-26
+
+### A calmer Settings
+
+- Every Settings page now has the same layout: short titled groups, one line of explanation at most, and the control on the right. Longer explanations are behind an info button.
+- Pages adapt to the window. Small windows stack controls and show the sidebar as icons; large windows use two columns.
+- Search finds single settings, opens the right page and outlines the result.
+- All themes are visible at once, and permissions show their state with one clear button.
+- **Remind me about calendar meetings** moved from Privacy to Capture.
+- Opening Settings no longer saves your API keys to the Keychain again. They are saved only when you change them.
+- Windows that open over the app shrink to fit it and can be resized.
+- Speech and translation model downloads show their progress. They used to say “Connecting…” until the download finished. They can also be cancelled.
+- The 12.5 GB translator for less common languages is no longer listed for everyone. A meeting that needs it offers the download and names the language, and **Add a language** in Settings checks any language in advance.
+- A meeting no longer has to wait for a translator: choose **Continue without it** to finish the transcript and summary now. If fewer than 1 in 10 lines need the extra translator, the meeting finishes without asking.
+
+### Meetings find their project
+
+- TrueMinutes compares meetings that have no project with the projects you already have. It adds a meeting on its own only when the discussion is similar and names the project several times.
+- When a meeting is similar but the project isn't clearly named, you get a suggestion. Open **Unassigned → Review suggestions** to add several at once, or choose **Not a match** to stop that suggestion.
+- Meetings added to a project also connect with its other meetings in Memory.
+
+### People, words and projects
+
+- Recognizing people across meetings works far more often. Turn it on in **Settings → Transcription → Voices**, name a speaker, and choose **Remember this voice**. TrueMinutes suggests the name next time and you confirm it. Voices are encrypted, stay on this Mac, and can be forgotten one by one or all at once.
+- Final transcripts now listen for each project's own words: names, corrections and terms from its other meetings.
+- **Settings → Transcription → Check past corrections** replays your past fixes and shows how many this version gets right, and whether that improved since the last one.
+- Open **Project brief** on any project to see current decisions, what changed and why, and what is still open. Every item opens its source, and nothing is marked changed or done until you confirm it.
+- Ask finds more of the relevant discussion when an answer is spread over several people's turns.
+
+### Simpler Memory settings
+
+- Turn Memory on and it works. **Build from**, **Extraction pipeline** and the model size limit are now plain choices under **More Memory options**. Your earlier choices are kept.
+- Memory keeps adding meetings when your Mac is low on memory. Only the AI step waits.
+- Memory tells you when it is working without AI and offers a small on-device model (Qwen 3.5 4B, 2.74 GB). Your model for summaries and Ask doesn't change.
+- One incomplete AI reply no longer stops a meeting from being added to Memory.
+
 ## [0.9.14] — 2026-12-23
 
 ### Find the right recording

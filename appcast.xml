@@ -6,49 +6,53 @@
     <description>TrueMinutes update feed</description>
     <language>en</language>
     <item>
-      <title>TrueMinutes 0.9.14</title>
-      <pubDate>Wed, 23 Dec 2026 12:21:57 +0000</pubDate>
-      <sparkle:version>202612230001</sparkle:version>
-      <sparkle:shortVersionString>0.9.14</sparkle:shortVersionString>
+      <title>TrueMinutes 0.9.15</title>
+      <pubDate>Sat, 26 Dec 2026 04:54:34 +0000</pubDate>
+      <sparkle:version>202612260001</sparkle:version>
+      <sparkle:shortVersionString>0.9.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>[0.9.14] — 2026-12-23</h2>
-<h3>Find the right recording</h3>
+<h2>[0.9.15] — 2026-12-26</h2>
+<h3>A calmer Settings</h3>
 <ul>
-<li>Group meetings by date, project or series. Collapse a group to focus on the next one, or click a project name to open it.</li>
-<li>Use <strong>With transcript</strong> to find recordings you can read. <strong>Needs attention</strong> shows recording, transcription and summary errors.</li>
-<li>A matching calendar event or meeting room can supply the saved transcript name. Recurring meetings show the date and time separately in the library. Reconnecting a calendar also checks older recordings.</li>
-<li>For unnamed calls, review a suggested title from the calendar or transcript and choose <strong>Use as title</strong>. Your edits take priority.</li>
-<li>Google Meet, Microsoft Teams, Zoom, Slack, Webex and Discord now have built-in logos. Renaming a meeting keeps its logo. Click the icon in the transcript header to correct it on this Mac. Choose <strong>Automatic</strong> to undo the correction.</li>
+<li>Every Settings page now has the same layout: short titled groups, one line of explanation at most, and the control on the right. Longer explanations are behind an info button.</li>
+<li>Pages adapt to the window. Small windows stack controls and show the sidebar as icons; large windows use two columns.</li>
+<li>Search finds single settings, opens the right page and outlines the result.</li>
+<li>All themes are visible at once, and permissions show their state with one clear button.</li>
+<li><strong>Remind me about calendar meetings</strong> moved from Privacy to Capture.</li>
+<li>Opening Settings no longer saves your API keys to the Keychain again. They are saved only when you change them.</li>
+<li>Windows that open over the app shrink to fit it and can be resized.</li>
+<li>Speech and translation model downloads show their progress. They used to say “Connecting…” until the download finished. They can also be cancelled.</li>
+<li>The 12.5 GB translator for less common languages is no longer listed for everyone. A meeting that needs it offers the download and names the language, and <strong>Add a language</strong> in Settings checks any language in advance.</li>
+<li>A meeting no longer has to wait for a translator: choose <strong>Continue without it</strong> to finish the transcript and summary now. If fewer than 1 in 10 lines need the extra translator, the meeting finishes without asking.</li>
 </ul>
-<h3>Organize a series once</h3>
+<h3>Meetings find their project</h3>
 <ul>
-<li>Browse <strong>Projects</strong> to find related series and one-off discussions. The sidebar groups matching project names across calendar accounts and nests subprojects. <strong>Other meetings</strong> shows calls outside a series.</li>
-<li>Assign or drag a recurring meeting to a project or series to include past and future calls. Turn off <strong>Apply to the whole series</strong> in <strong>Organize meeting</strong> to move just one recording.</li>
-<li>Find ungrouped recordings in <strong>Unassigned</strong>. If a recurring invite is missing, open <strong>Organize meeting → Series</strong> on an unnamed call to review similar times. Rejoining one invitation no longer creates a recurring series by itself.</li>
+<li>TrueMinutes compares meetings that have no project with the projects you already have. It adds a meeting on its own only when the discussion is similar and names the project several times.</li>
+<li>When a meeting is similar but the project isn't clearly named, you get a suggestion. Open <strong>Unassigned → Review suggestions</strong> to add several at once, or choose <strong>Not a match</strong> to stop that suggestion.</li>
+<li>Meetings added to a project also connect with its other meetings in Memory.</li>
 </ul>
-<h3>Ask and Memory</h3>
+<h3>People, words and projects</h3>
 <ul>
-<li>With Memory enabled, Trace History checks the same series first and then the same project. Meetings assigned to different projects stay separate even when they share a recurring invite.</li>
-<li>See matching transcript excerpts while Ask prepares an answer. Open a source to check a quote, search for an exact phrase in quotation marks or ask what changed since an earlier discussion.</li>
-<li><strong>Future meetings only</strong> excludes existing sources. Resuming with that setting keeps previously processed sources and skips material added while Memory was off.</li>
+<li>Recognizing people across meetings works far more often. Turn it on in <strong>Settings → Transcription → Voices</strong>, name a speaker, and choose <strong>Remember this voice</strong>. TrueMinutes suggests the name next time and you confirm it. Voices are encrypted, stay on this Mac, and can be forgotten one by one or all at once.</li>
+<li>Final transcripts now listen for each project's own words: names, corrections and terms from its other meetings.</li>
+<li><strong>Settings → Transcription → Check past corrections</strong> replays your past fixes and shows how many this version gets right, and whether that improved since the last one.</li>
+<li>Open <strong>Project brief</strong> on any project to see current decisions, what changed and why, and what is still open. Every item opens its source, and nothing is marked changed or done until you confirm it.</li>
+<li>Ask finds more of the relevant discussion when an answer is spread over several people's turns.</li>
 </ul>
-<h3>Recording and performance</h3>
+<h3>Simpler Memory settings</h3>
 <ul>
-<li>Switching browser tabs during a call no longer ends the recording or prompts you to record it again. The live transcript shows a single notice when another tab is playing audio.</li>
-<li>The local inference helper can go idle after it finishes work.</li>
-</ul>
-<h3>Before updating</h3>
-<ul>
-<li>This update upgrades the local meeting library. Back up your library before updating if you may need to return to an older version.</li>
-<li>Signed with TrueMinutes Internal and distributed without Apple notarization. macOS may show a Gatekeeper warning or ask for Keychain access after the update.</li>
+<li>Turn Memory on and it works. <strong>Build from</strong>, <strong>Extraction pipeline</strong> and the model size limit are now plain choices under <strong>More Memory options</strong>. Your earlier choices are kept.</li>
+<li>Memory keeps adding meetings when your Mac is low on memory. Only the AI step waits.</li>
+<li>Memory tells you when it is working without AI and offers a small on-device model (Qwen 3.5 4B, 2.74 GB). Your model for summaries and Ask doesn't change.</li>
+<li>One incomplete AI reply no longer stops a meeting from being added to Memory.</li>
 </ul>
 ]]></description>
       <enclosure
-        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.14/TrueMinutes-0.9.14.dmg"
-        length="71755739"
+        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.15/TrueMinutes-0.9.15.dmg"
+        length="71907288"
         type="application/octet-stream"
-        sparkle:edSignature="xToNqtV9ASes0gT9mjbw77c/YSaqTD1vXFGXUAo6EuR6k/WCvotcnbeeSR9HHbp4ICjpb+z+CjskVr4iBpsKCA==" />
+        sparkle:edSignature="FY52fBJ9YUkdxVHlsdqOakzw9XgdOHUPH9GqGxXVDWli6iWgp2JX7j2YL0o03WI/Z44dr1+358dztvnRm/OMBA==" />
     </item>
   </channel>
 </rss>
