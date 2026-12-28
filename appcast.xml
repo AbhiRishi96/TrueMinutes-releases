@@ -1,18 +1,27 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
   <channel>
     <title>TrueMinutes</title>
     <link>https://github.com/AbhiRishi96/TrueMinutes-releases</link>
     <description>TrueMinutes update feed</description>
     <language>en</language>
+    <sparkle:bundleIdentifier>com.trueminutes.app</sparkle:bundleIdentifier>
     <item>
       <title>TrueMinutes 0.9.16</title>
-      <pubDate>Mon, 28 Dec 2026 11:52:53 +0000</pubDate>
-      <sparkle:version>202612280001</sparkle:version>
+      <pubDate>Mon, 28 Dec 2026 17:55:30 +0000</pubDate>
+      <sparkle:version>202612280002</sparkle:version>
       <sparkle:shortVersionString>0.9.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h2>[0.9.16] — 2026-12-28</h2>
+<h3>Hotpatch · Build 202612280002</h3>
+<ul>
+<li>When 25 or more deletion records arrive from another Mac, review the list before they take effect here. Choose <strong>Apply deletions</strong> to continue or <strong>Review later</strong> to keep sync paused. Reopen the list in <strong>Settings → Integrations → Sync across Macs</strong>. If the list changes before you confirm, TrueMinutes asks again.</li>
+<li>Open <strong>Changelog</strong> under <strong>Settings → General → Help and updates</strong> to see release notes on the TrueMinutes website.</li>
+<li>TrueMinutes now verifies the update feed and release notes, and checks the signed download before unpacking it.</li>
+<li>Speech downloads now check file contents against the app’s trusted list. Connections to model hosts, cloud services and integrations have tighter restrictions on redirects.</li>
+</ul>
 <h3>Meetings</h3>
 <ul>
 <li>Meetings with a complete transcript and summary no longer say “No transcript”. Existing ones are corrected the next time TrueMinutes opens. A meeting that stopped processing but still has transcript text now says <strong>Incomplete</strong>.</li>
@@ -31,11 +40,10 @@
 <li>Automatic sync keeps trying when the first sync after opening the app fails. It used to stop until you chose <strong>Sync now</strong>.</li>
 </ul>
 ]]></description>
-      <enclosure
-        url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.16/TrueMinutes-0.9.16.dmg"
-        length="72439993"
-        type="application/octet-stream"
-        sparkle:edSignature="4nIeOEym6hL/leYhJHXG6/K/G7Vh72iYBVhZZx3GkJDyrzlfRatzVu3s8LNKgUORirHHfiR2aMlOmDvaMNlWBQ==" />
+      <enclosure url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.16/TrueMinutes-0.9.16.dmg" length="72490300" type="application/octet-stream" sparkle:edSignature="Ceqt5R+VzHgycGr6Znhibp8R5Y1i589MTUfiRw9al3fg5TwnBX+r3vblCgqpiKmMsypRv/Q7qzhJ87HYGG8UAA=="></enclosure>
     </item>
   </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: AJ6d/N7Jh/XCOEJ2uA57UwwdSyWPiHGd91Ue/LAnlCufkn1N8Lfq2XXnjjgVKtt6n8uxHPIuJm4B6i4Ho92YBw==
+length: 4106
+-->

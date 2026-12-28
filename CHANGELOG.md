@@ -6,6 +6,13 @@ All notable changes to TrueMinutes releases.
 
 ## [0.9.16] — 2026-12-28
 
+### Hotpatch · Build 202612280002
+
+- When 25 or more deletion records arrive from another Mac, review the list before they take effect here. Choose **Apply deletions** to continue or **Review later** to keep sync paused. Reopen the list in **Settings → Integrations → Sync across Macs**. If the list changes before you confirm, TrueMinutes asks again.
+- Open **Changelog** under **Settings → General → Help and updates** to see release notes on the TrueMinutes website.
+- TrueMinutes now verifies the update feed and release notes, and checks the signed download before unpacking it.
+- Speech downloads now check file contents against the app’s trusted list. Connections to model hosts, cloud services and integrations have tighter restrictions on redirects.
+
 ### Meetings
 
 - Meetings with a complete transcript and summary no longer say “No transcript”. Existing ones are corrected the next time TrueMinutes opens. A meeting that stopped processing but still has transcript text now says **Incomplete**.
