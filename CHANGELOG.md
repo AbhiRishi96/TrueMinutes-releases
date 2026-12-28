@@ -4,6 +4,25 @@ All notable changes to TrueMinutes releases.
 
 ## [Unreleased]
 
+## [0.9.16] — 2026-12-28
+
+### Meetings
+
+- Meetings with a complete transcript and summary no longer say “No transcript”. Existing ones are corrected the next time TrueMinutes opens. A meeting that stopped processing but still has transcript text now says **Incomplete**.
+- Select several meetings and move, archive or delete them together. Click a date to select that whole day, tick single meetings, Shift-click for a range, or drag the selection onto a folder. Moving a selection never moves other meetings in the same series.
+- Going back from a meeting returns you to the same place in the list, with your search, filters and selection intact.
+- The list has a new look: each day is a card, summaries show two lines, and headings stay in view as you scroll.
+
+### Appearance
+
+- The ribbon and gradients from the TrueMinutes website now sit behind the app and follow your theme in light and dark. They are quieter on reading pages, and off when macOS is set to reduce transparency or increase contrast.
+
+### Fixed
+
+- Updating TrueMinutes no longer erases saved sign-ins and API keys. macOS can block a new version from reading them until you choose **Authorize access**, and the app used to treat that as having none saved. If accounts were signed out after an earlier update, sign in to them once more.
+- Google Drive sync renews a rejected sign-in by itself. If that isn’t enough, Settings shows **Sign in again** instead of asking you to connect an account that is already connected. A full Drive, a busy service or a blocked account now has its own message.
+- Automatic sync keeps trying when the first sync after opening the app fails. It used to stop until you chose **Sync now**.
+
 ## [0.9.15] — 2026-12-26
 
 ### A calmer Settings
