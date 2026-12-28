@@ -9,12 +9,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <sparkle:bundleIdentifier>com.trueminutes.app</sparkle:bundleIdentifier>
     <item>
       <title>TrueMinutes 0.9.16</title>
-      <pubDate>Mon, 28 Dec 2026 17:55:30 +0000</pubDate>
-      <sparkle:version>202612280002</sparkle:version>
+      <pubDate>Mon, 28 Dec 2026 20:22:49 +0000</pubDate>
+      <sparkle:version>202612290001</sparkle:version>
       <sparkle:shortVersionString>0.9.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h2>[0.9.16] — 2026-12-28</h2>
+<h3>Google Drive hotfix · Build 202612290001</h3>
+<ul>
+<li>Editing a meeting or updating meeting memory now uploads changes without scanning the entire Google Drive library afterward.</li>
+<li>After one initial check, TrueMinutes asks Drive for changes since the last successful check. Manual sync, automatic checks and deletion review remain available.</li>
+</ul>
 <h3>Hotpatch · Build 202612280002</h3>
 <ul>
 <li>When 25 or more deletion records arrive from another Mac, review the list before they take effect here. Choose <strong>Apply deletions</strong> to continue or <strong>Review later</strong> to keep sync paused. Reopen the list in <strong>Settings → Integrations → Sync across Macs</strong>. If the list changes before you confirm, TrueMinutes asks again.</li>
@@ -40,10 +45,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <li>Automatic sync keeps trying when the first sync after opening the app fails. It used to stop until you chose <strong>Sync now</strong>.</li>
 </ul>
 ]]></description>
-      <enclosure url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.16/TrueMinutes-0.9.16.dmg" length="72490300" type="application/octet-stream" sparkle:edSignature="Ceqt5R+VzHgycGr6Znhibp8R5Y1i589MTUfiRw9al3fg5TwnBX+r3vblCgqpiKmMsypRv/Q7qzhJ87HYGG8UAA=="></enclosure>
+      <enclosure url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.16/TrueMinutes-0.9.16.dmg" length="72530248" type="application/octet-stream" sparkle:edSignature="hK3kW3B7Mnv6lBuYD4Bez9NSjNFx8wonP8PW/0PIH2NOanusYfRVEGsQ8V8dGifgPY7+KSmOb90coyGNqTYjBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AJ6d/N7Jh/XCOEJ2uA57UwwdSyWPiHGd91Ue/LAnlCufkn1N8Lfq2XXnjjgVKtt6n8uxHPIuJm4B6i4Ho92YBw==
-length: 4106
+edSignature: PWhoc1EngVEThMYHA6Q0S5QY53rV1cVjJxzbTksbnhXN8kwLTmIYtl8OqXPvfaJvKPMhpgPBl5OcHGOXOzMlDw==
+length: 4472
 -->

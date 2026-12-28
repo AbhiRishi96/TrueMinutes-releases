@@ -6,6 +6,11 @@ All notable changes to TrueMinutes releases.
 
 ## [0.9.16] — 2026-12-28
 
+### Google Drive hotfix · Build 202612290001
+
+- Editing a meeting or updating meeting memory now uploads changes without scanning the entire Google Drive library afterward.
+- After one initial check, TrueMinutes asks Drive for changes since the last successful check. Manual sync, automatic checks and deletion review remain available.
+
 ### Hotpatch · Build 202612280002
 
 - When 25 or more deletion records arrive from another Mac, review the list before they take effect here. Choose **Apply deletions** to continue or **Review later** to keep sync paused. Reopen the list in **Settings → Integrations → Sync across Macs**. If the list changes before you confirm, TrueMinutes asks again.
