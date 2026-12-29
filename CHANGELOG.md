@@ -6,6 +6,10 @@ All notable changes to TrueMinutes releases.
 
 ## [0.9.16] — 2026-12-28
 
+### Home layout fix · Build 202612290003
+
+- Home now fits the window again. On smaller windows and laptop screens, the top and bottom of the app could be cut off, including parts of the sidebar.
+
 ### Responsiveness and sidebar · Build 202612290002
 
 - Fixed a freeze that could occur while syncing deleted meetings with cloud settings open.

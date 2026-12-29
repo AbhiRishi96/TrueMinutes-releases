@@ -9,12 +9,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <sparkle:bundleIdentifier>com.trueminutes.app</sparkle:bundleIdentifier>
     <item>
       <title>TrueMinutes 0.9.16</title>
-      <pubDate>Tue, 29 Dec 2026 07:28:33 +0000</pubDate>
-      <sparkle:version>202612290002</sparkle:version>
+      <pubDate>Tue, 29 Dec 2026 09:02:26 +0000</pubDate>
+      <sparkle:version>202612290003</sparkle:version>
       <sparkle:shortVersionString>0.9.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h2>[0.9.16] — 2026-12-28</h2>
+<h3>Home layout fix · Build 202612290003</h3>
+<ul>
+<li>Home now fits the window again. On smaller windows and laptop screens, the top and bottom of the app could be cut off, including parts of the sidebar.</li>
+</ul>
 <h3>Responsiveness and sidebar · Build 202612290002</h3>
 <ul>
 <li>Fixed a freeze that could occur while syncing deleted meetings with cloud settings open.</li>
@@ -51,10 +55,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <li>Automatic sync keeps trying when the first sync after opening the app fails. It used to stop until you chose <strong>Sync now</strong>.</li>
 </ul>
 ]]></description>
-      <enclosure url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.16/TrueMinutes-0.9.16.dmg" length="72577075" type="application/octet-stream" sparkle:edSignature="RjELXXfoaQZ2/MJNraF93O3uDhxmeWlrtoLQiBfBgNAUPECc9IgspkPtYpgV5TGoe4Ro8woWGxcuSwCKdUNEDA=="></enclosure>
+      <enclosure url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.16/TrueMinutes-0.9.16.dmg" length="72567720" type="application/octet-stream" sparkle:edSignature="CliomleIrvfxPc6vPWo4Fx11I5ZDv3q5qaVS1rPLOMN3X9Ou35g5ASH4WifecmPfRKzAncwLr9h9LTAM9SOLCA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: LZyb3F5ze5AHNCBno05LbjHnPaQokhPMZw+h+TtHEMU5VSSgcTy/K7INOtoMK/8LoSyyI6EhxjitnTL3qaILDw==
-length: 4866
+edSignature: bGgD9xdYP/6IUGdPRbXm4MKe1KM94bncVa1r3DgtP8J40x3d+waWON30yLxyzZowNuipJ1h+bSI74ncDHihSBg==
+length: 5084
 -->
