@@ -6,6 +6,12 @@ All notable changes to TrueMinutes releases.
 
 ## [0.9.16] — 2026-12-28
 
+### Responsiveness and sidebar · Build 202612290002
+
+- Fixed a freeze that could occur while syncing deleted meetings with cloud settings open.
+- The Home header and recording controls now stay in place as you scroll.
+- The expanded sidebar spaces navigation buttons evenly and shows the Settings label when selected. Narrow sidebars keep the compact gear.
+
 ### Google Drive hotfix · Build 202612290001
 
 - Editing a meeting or updating meeting memory now uploads changes without scanning the entire Google Drive library afterward.

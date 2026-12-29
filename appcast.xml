@@ -9,12 +9,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <sparkle:bundleIdentifier>com.trueminutes.app</sparkle:bundleIdentifier>
     <item>
       <title>TrueMinutes 0.9.16</title>
-      <pubDate>Mon, 28 Dec 2026 20:22:49 +0000</pubDate>
-      <sparkle:version>202612290001</sparkle:version>
+      <pubDate>Tue, 29 Dec 2026 07:28:33 +0000</pubDate>
+      <sparkle:version>202612290002</sparkle:version>
       <sparkle:shortVersionString>0.9.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h2>[0.9.16] — 2026-12-28</h2>
+<h3>Responsiveness and sidebar · Build 202612290002</h3>
+<ul>
+<li>Fixed a freeze that could occur while syncing deleted meetings with cloud settings open.</li>
+<li>The Home header and recording controls now stay in place as you scroll.</li>
+<li>The expanded sidebar spaces navigation buttons evenly and shows the Settings label when selected. Narrow sidebars keep the compact gear.</li>
+</ul>
 <h3>Google Drive hotfix · Build 202612290001</h3>
 <ul>
 <li>Editing a meeting or updating meeting memory now uploads changes without scanning the entire Google Drive library afterward.</li>
@@ -45,10 +51,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <li>Automatic sync keeps trying when the first sync after opening the app fails. It used to stop until you chose <strong>Sync now</strong>.</li>
 </ul>
 ]]></description>
-      <enclosure url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.16/TrueMinutes-0.9.16.dmg" length="72530248" type="application/octet-stream" sparkle:edSignature="hK3kW3B7Mnv6lBuYD4Bez9NSjNFx8wonP8PW/0PIH2NOanusYfRVEGsQ8V8dGifgPY7+KSmOb90coyGNqTYjBw=="></enclosure>
+      <enclosure url="https://github.com/AbhiRishi96/TrueMinutes-releases/releases/download/v0.9.16/TrueMinutes-0.9.16.dmg" length="72577075" type="application/octet-stream" sparkle:edSignature="RjELXXfoaQZ2/MJNraF93O3uDhxmeWlrtoLQiBfBgNAUPECc9IgspkPtYpgV5TGoe4Ro8woWGxcuSwCKdUNEDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PWhoc1EngVEThMYHA6Q0S5QY53rV1cVjJxzbTksbnhXN8kwLTmIYtl8OqXPvfaJvKPMhpgPBl5OcHGOXOzMlDw==
-length: 4472
+edSignature: LZyb3F5ze5AHNCBno05LbjHnPaQokhPMZw+h+TtHEMU5VSSgcTy/K7INOtoMK/8LoSyyI6EhxjitnTL3qaILDw==
+length: 4866
 -->
